@@ -4,12 +4,17 @@
 
 `EM PRODUÇÃO` · Está **em uso diário** pela equipe da clínica (direção, recepção, terapeutas e prestadores de serviço), com perfis e permissões para cada função.
 
-> **Código-fonte:** o repositório do sistema é privado, porque ele trata dados de saúde de crianças. Esta página é só uma vitrine do produto, da arquitetura e das práticas de segurança. Nenhum dado de paciente, profissional ou da clínica aparece aqui.
+> **Sobre as imagens:** todas as capturas vêm do sistema real, mas preenchido com **dados fictícios**. Crianças, responsáveis, profissionais, telefones, registros clínicos e valores são inventados. Nenhum dado de paciente ou da clínica aparece aqui.
+>
+> **Código-fonte:** o repositório do sistema é privado, porque ele trata dados de saúde de crianças. Esta página é só uma vitrine do produto, da arquitetura e das práticas de segurança.
+
+![Painel inicial](docs/screenshots/01-painel.png)
 
 ---
 
 ## Sumário
 - [O que o sistema faz](#o-que-o-sistema-faz)
+- [Telas](#telas)
 - [Prontuário e sigilo profissional](#prontuário-e-sigilo-profissional)
 - [Arquitetura](#arquitetura)
 - [Segurança e LGPD](#segurança-e-lgpd)
@@ -31,6 +36,38 @@
 | **Fiscal** | Lançamento mensal por paciente e profissional, com sessões, datas e valores tirados da agenda, e **demonstrativo para emissão de nota fiscal** em PDF e Excel. Texto da nota em modelo por paciente, vencimentos e histórico dos relatórios enviados. |
 | **Gestão** | Usuários com perfis (Master, Admin, Secretária, Terapeuta, Prestador de serviço) e **permissões por módulo** (ver, criar, editar, excluir), visibilidade de evoluções entre profissionais, quadro de avisos com confirmação de leitura, importação de dados por planilha e instalação como aplicativo (PWA). |
 | **LGPD** | Termo de consentimento obrigatório no cadastro, consentimentos dos responsáveis, página de privacidade e atendimento aos **direitos do titular** (exportação, correção, revogação de consentimento e exclusão de dados), com acompanhamento de cada pedido. |
+
+---
+
+## Telas
+
+**Agenda da semana**, com profissionais, salas, status dos atendimentos e aviso de evoluções pendentes.
+
+![Agenda](docs/screenshots/02-agenda.png)
+
+**Pacientes**, com busca e filtros por situação e especialidade.
+
+![Lista de pacientes](docs/screenshots/03-pacientes.png)
+
+**Ficha do paciente**, com idade, responsável, histórico e próxima consulta, além das abas de agenda, financeiro, prontuário, plano terapêutico e relatórios.
+
+![Ficha do paciente](docs/screenshots/04-ficha-paciente.png)
+
+**Prontuário eletrônico**: linha do tempo de anamneses, avaliações e evoluções, com registros imutáveis e histórico de versões.
+
+![Prontuário](docs/screenshots/05-prontuario.png)
+
+**Sigilo da Psicologia**: o registro da psicóloga aparece na linha do tempo, mas o conteúdo fica restrito à autora.
+
+![Registro sigiloso](docs/screenshots/06-prontuario-sigilo.png)
+
+**Financeiro — contas a receber**, com totais por situação, filtros por período, profissional e especialidade, e exportação em Excel e PDF.
+
+![Financeiro](docs/screenshots/07-financeiro.png)
+
+**Permissões por módulo**: a direção define o que cada pessoa pode ver, criar, editar e excluir.
+
+![Permissões](docs/screenshots/08-permissoes.png)
 
 ---
 
